@@ -1,5 +1,7 @@
 *.class
 *.log
+target/
+relatorio*.pdf
 nbproject/private/
 nbactions-private.xml
 .idea/
