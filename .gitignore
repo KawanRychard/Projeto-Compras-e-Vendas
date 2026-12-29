@@ -1,0 +1,7 @@
+*.class
+*.log
+nbproject/private/
+nbactions-private.xml
+.idea/
+.DS_Store
+Thumbs.db
